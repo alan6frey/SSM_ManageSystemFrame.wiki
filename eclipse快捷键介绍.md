@@ -9,3 +9,5 @@ alt+shift+2,选中变量，批量替换
 ctrl+shift+o 清理导入但没有使用的包
 
 ctrl+h 全局搜索
+
+浏览器中：ctrl+f5，强制性全部刷新
